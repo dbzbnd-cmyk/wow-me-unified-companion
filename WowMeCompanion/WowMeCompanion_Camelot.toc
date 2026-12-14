@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: WOW ME Companion
+## Notes: Record your position, equipment, storage, and an optional on-request combat sheet.
+## Version: 0.4.0
+## SavedVariablesPerCharacter: WowMeCompanionRecord, WowMeCompanionBags, WowMeCompanionBank, WowMeCompanionMetadata, WowMeCompanionBagLayout, WowMeCompanionBankLayout, WowMeCombatSheetRecord
+Storage.lua
+Companion.lua
